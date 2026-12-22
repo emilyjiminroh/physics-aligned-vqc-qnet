@@ -1,0 +1,14 @@
+model,params,family,ratio_to_VQC
+Linear,9,classical,0.06569343065693431
+RFF-matched,136,classical,0.9927007299270073
+TrigPoly-pairwise,137,classical,1.0
+MLP-matched,141,classical,1.0291970802919708
+SIREN-matched,141,classical,1.0291970802919708
+TrigPoly,141,classical,1.0291970802919708
+MLP-deep,145,classical,1.0583941605839415
+TrigPoly-diag,145,classical,1.0583941605839415
+MLP-large,4801,classical,35.043795620437955
+VQC,137,quantum,1.0
+VQC-noentangle,137,quantum,1.0
+VQC-noreupload,137,quantum,1.0
+VQC-pairentangle,137,quantum,1.0
