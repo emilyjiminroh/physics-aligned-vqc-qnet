@@ -1,0 +1,128 @@
+## A metrics seeds 0-2
+S0-routing | MLP-matched | n 3 | r2 0.4366+-0.0348 | regret 0.3474+-0.0474 | kendall 0.5055+-0.0116
+S0-routing | SIREN-matched | n 3 | r2 0.8354+-0.0040 | regret 0.1027+-0.0273 | kendall 0.6664+-0.0276
+S0-routing | TrigPoly | n 3 | r2 0.8373+-0.0171 | regret 0.1012+-0.0207 | kendall 0.6616+-0.0180
+S0-routing | TrigPoly-pairwise | n 3 | r2 0.5260+-0.1100 | regret 0.2293+-0.1525 | kendall 0.6158+-0.1361
+S0-routing | VQC | n 3 | r2 0.7783+-0.0031 | regret 0.1174+-0.0231 | kendall 0.6738+-0.0139
+S1-satQKD | MLP-matched | n 3 | r2 0.7163+-0.0742 | regret 0.1978+-0.0484 | kendall 0.4242+-0.0138
+S1-satQKD | SIREN-matched | n 3 | r2 0.8750+-0.0147 | regret 0.1586+-0.0070 | kendall 0.4671+-0.0130
+S1-satQKD | TrigPoly | n 3 | r2 0.8180+-0.0284 | regret 0.1751+-0.0070 | kendall 0.4544+-0.0093
+S1-satQKD | TrigPoly-pairwise | n 3 | r2 0.7493+-0.0251 | regret 0.1794+-0.0164 | kendall 0.4462+-0.0241
+S1-satQKD | VQC | n 3 | r2 0.8681+-0.0291 | regret 0.1435+-0.0147 | kendall 0.4764+-0.0132
+S2-recalib | MLP-matched | n 3 | r2 0.8167+-0.0368 | regret 0.0926+-0.0201 | kendall 0.4656+-0.0486
+S2-recalib | SIREN-matched | n 3 | r2 0.9420+-0.0073 | regret 0.0370+-0.0102 | kendall 0.5805+-0.0173
+S2-recalib | TrigPoly | n 3 | r2 0.9118+-0.0215 | regret 0.0541+-0.0029 | kendall 0.5574+-0.0141
+S2-recalib | TrigPoly-pairwise | n 3 | r2 0.8599+-0.0089 | regret 0.0625+-0.0165 | kendall 0.5374+-0.0182
+S2-recalib | VQC | n 3 | r2 0.9305+-0.0105 | regret 0.0410+-0.0052 | kendall 0.5743+-0.0126
+S3-revival | MLP-matched | n 3 | r2 0.8965+-0.0159 | regret 0.1281+-0.0212 | kendall 0.4610+-0.0522
+S3-revival | SIREN-matched | n 3 | r2 0.9211+-0.0071 | regret 0.1410+-0.0103 | kendall 0.3880+-0.0282
+S3-revival | TrigPoly | n 3 | r2 0.8961+-0.0292 | regret 0.1346+-0.0177 | kendall 0.4063+-0.0645
+S3-revival | TrigPoly-pairwise | n 3 | r2 0.8812+-0.0163 | regret 0.1332+-0.0308 | kendall 0.3952+-0.0321
+S3-revival | VQC | n 3 | r2 0.9223+-0.0024 | regret 0.1302+-0.0270 | kendall 0.4067+-0.0203
+## A decisions seeds 0-2
+S0-routing | VQC | groups 750 | top1 0.7347 | top2 0.9267 | regret 0.1174 | loss_when_miss mean 0.4426 median 0.3885 | yield_retained 0.9281 | random_retained 0.2100
+S0-routing | TrigPoly | groups 750 | top1 0.7560 | top2 0.9240 | regret 0.1012 | loss_when_miss mean 0.4149 median 0.3513 | yield_retained 0.9436 | random_retained 0.2100
+S0-routing | SIREN-matched | groups 750 | top1 0.7573 | top2 0.9187 | regret 0.1027 | loss_when_miss mean 0.4232 median 0.3545 | yield_retained 0.9393 | random_retained 0.2100
+S0-routing | MLP-matched | groups 750 | top1 0.5213 | top2 0.6867 | regret 0.3474 | loss_when_miss mean 0.7258 median 0.9412 | yield_retained 0.7849 | random_retained 0.2100
+S0-routing | TrigPoly-pairwise | groups 750 | top1 0.6440 | top2 0.7867 | regret 0.2293 | loss_when_miss mean 0.6441 median 0.7712 | yield_retained 0.8790 | random_retained 0.2100
+S0-routing | PAIR VQC vs TrigPoly | disagree 0.2093 | both_hit 0.6560 | both_miss 0.1653 | when_disagree: VQC_better 0.4459 TrigPoly_better 0.5541 | loss_on_disagree VQC 0.3405 TrigPoly 0.2631 | per-seed disagree 0.208 0.248 0.172
+S0-routing | PAIR VQC vs SIREN-matched | disagree 0.2107 | both_hit 0.6587 | both_miss 0.1667 | when_disagree: VQC_better 0.4494 SIREN-matched_better 0.5506 | loss_on_disagree VQC 0.3293 SIREN-matched 0.2593 | per-seed disagree 0.240 0.232 0.160
+S0-routing | PAIR SIREN-matched vs TrigPoly | disagree 0.0880 | both_hit 0.7200 | both_miss 0.2067 | when_disagree: SIREN-matched_better 0.4697 TrigPoly_better 0.5303 | loss_on_disagree SIREN-matched 0.3317 TrigPoly 0.3153 | per-seed disagree 0.112 0.084 0.068
+S1-satQKD | VQC | groups 750 | top1 0.6760 | top2 0.8293 | regret 0.1435 | loss_when_miss mean 0.4429 median 0.2605 | yield_retained 0.9584 | random_retained 0.2631
+S1-satQKD | TrigPoly | groups 750 | top1 0.6427 | top2 0.7920 | regret 0.1751 | loss_when_miss mean 0.4899 median 0.3720 | yield_retained 0.9410 | random_retained 0.2631
+S1-satQKD | SIREN-matched | groups 750 | top1 0.6680 | top2 0.7907 | regret 0.1586 | loss_when_miss mean 0.4777 median 0.3557 | yield_retained 0.9505 | random_retained 0.2631
+S1-satQKD | MLP-matched | groups 750 | top1 0.6080 | top2 0.7667 | regret 0.1978 | loss_when_miss mean 0.5046 median 0.5210 | yield_retained 0.8890 | random_retained 0.2631
+S1-satQKD | TrigPoly-pairwise | groups 750 | top1 0.6253 | top2 0.7827 | regret 0.1794 | loss_when_miss mean 0.4787 median 0.4133 | yield_retained 0.9106 | random_retained 0.2631
+S1-satQKD | PAIR VQC vs TrigPoly | disagree 0.3147 | both_hit 0.5573 | both_miss 0.2387 | when_disagree: VQC_better 0.4237 TrigPoly_better 0.2754 | loss_on_disagree VQC 0.3161 TrigPoly 0.4164 | per-seed disagree 0.312 0.292 0.340
+S1-satQKD | PAIR VQC vs SIREN-matched | disagree 0.2893 | both_hit 0.5787 | both_miss 0.2347 | when_disagree: VQC_better 0.3687 SIREN-matched_better 0.2949 | loss_on_disagree VQC 0.3325 SIREN-matched 0.3846 | per-seed disagree 0.300 0.260 0.308
+S1-satQKD | PAIR SIREN-matched vs TrigPoly | disagree 0.2493 | both_hit 0.5920 | both_miss 0.2813 | when_disagree: SIREN-matched_better 0.3262 TrigPoly_better 0.2406 | loss_on_disagree SIREN-matched 0.3974 TrigPoly 0.4635 | per-seed disagree 0.280 0.188 0.280
+S2-recalib | VQC | groups 750 | top1 0.7093 | top2 0.8320 | regret 0.0410 | loss_when_miss mean 0.1409 median 0.0000 | yield_retained 0.9786 | random_retained 0.3415
+S2-recalib | TrigPoly | groups 750 | top1 0.6933 | top2 0.8320 | regret 0.0541 | loss_when_miss mean 0.1763 median 0.0239 | yield_retained 0.9713 | random_retained 0.3415
+S2-recalib | SIREN-matched | groups 750 | top1 0.7147 | top2 0.8373 | regret 0.0370 | loss_when_miss mean 0.1298 median 0.0000 | yield_retained 0.9751 | random_retained 0.3415
+S2-recalib | MLP-matched | groups 750 | top1 0.6347 | top2 0.7800 | regret 0.0926 | loss_when_miss mean 0.2534 median 0.0942 | yield_retained 0.9241 | random_retained 0.3415
+S2-recalib | TrigPoly-pairwise | groups 750 | top1 0.6907 | top2 0.8200 | regret 0.0625 | loss_when_miss mean 0.2020 median 0.0269 | yield_retained 0.9686 | random_retained 0.3415
+S2-recalib | PAIR VQC vs TrigPoly | disagree 0.2613 | both_hit 0.6173 | both_miss 0.2147 | when_disagree: VQC_better 0.3010 TrigPoly_better 0.2449 | loss_on_disagree VQC 0.1086 TrigPoly 0.1588 | per-seed disagree 0.244 0.264 0.276
+S2-recalib | PAIR VQC vs SIREN-matched | disagree 0.2160 | both_hit 0.6467 | both_miss 0.2227 | when_disagree: VQC_better 0.2346 SIREN-matched_better 0.3086 | loss_on_disagree VQC 0.1298 SIREN-matched 0.1117 | per-seed disagree 0.220 0.216 0.212
+S2-recalib | PAIR SIREN-matched vs TrigPoly | disagree 0.2240 | both_hit 0.6373 | both_miss 0.2293 | when_disagree: SIREN-matched_better 0.3274 TrigPoly_better 0.1905 | loss_on_disagree SIREN-matched 0.0982 TrigPoly 0.1742 | per-seed disagree 0.236 0.232 0.204
+S3-revival | VQC | groups 750 | top1 0.7613 | top2 0.8827 | regret 0.1302 | loss_when_miss mean 0.5454 median 0.5601 | yield_retained 0.9815 | random_retained 0.2013
+S3-revival | TrigPoly | groups 750 | top1 0.7600 | top2 0.8853 | regret 0.1346 | loss_when_miss mean 0.5607 median 0.6201 | yield_retained 0.9765 | random_retained 0.2013
+S3-revival | SIREN-matched | groups 750 | top1 0.7693 | top2 0.8680 | regret 0.1410 | loss_when_miss mean 0.6111 median 0.8667 | yield_retained 0.9835 | random_retained 0.2013
+S3-revival | MLP-matched | groups 750 | top1 0.7640 | top2 0.8893 | regret 0.1281 | loss_when_miss mean 0.5426 median 0.4104 | yield_retained 0.9749 | random_retained 0.2013
+S3-revival | TrigPoly-pairwise | groups 750 | top1 0.7573 | top2 0.8787 | regret 0.1332 | loss_when_miss mean 0.5491 median 0.5241 | yield_retained 0.9769 | random_retained 0.2013
+S3-revival | PAIR VQC vs TrigPoly | disagree 0.1627 | both_hit 0.7133 | both_miss 0.1920 | when_disagree: VQC_better 0.5656 TrigPoly_better 0.4344 | loss_on_disagree VQC 0.5132 TrigPoly 0.5403 | per-seed disagree 0.152 0.156 0.180
+S3-revival | PAIR VQC vs SIREN-matched | disagree 0.1653 | both_hit 0.7187 | both_miss 0.1880 | when_disagree: VQC_better 0.5000 SIREN-matched_better 0.5000 | loss_on_disagree VQC 0.5009 SIREN-matched 0.5662 | per-seed disagree 0.192 0.160 0.144
+S3-revival | PAIR SIREN-matched vs TrigPoly | disagree 0.1613 | both_hit 0.7160 | both_miss 0.1867 | when_disagree: SIREN-matched_better 0.5620 TrigPoly_better 0.4380 | loss_on_disagree SIREN-matched 0.5682 TrigPoly 0.5287 | per-seed disagree 0.188 0.164 0.132
+## A metrics seeds 0-4
+S0-routing | MLP-matched | n 5 | r2 0.4512+-0.0321 | regret 0.3378+-0.0378 | kendall 0.5238+-0.0264
+S0-routing | SIREN-matched | n 5 | r2 0.8354+-0.0097 | regret 0.1079+-0.0223 | kendall 0.6666+-0.0196
+S0-routing | TrigPoly | n 5 | r2 0.8303+-0.0211 | regret 0.1059+-0.0166 | kendall 0.6595+-0.0131
+S0-routing | TrigPoly-pairwise | n 5 | r2 0.5170+-0.1084 | regret 0.2607+-0.1494 | kendall 0.6003+-0.1303
+S0-routing | VQC | n 5 | r2 0.7948+-0.0237 | regret 0.1094+-0.0213 | kendall 0.6779+-0.0114
+S1-satQKD | MLP-matched | n 5 | r2 0.6845+-0.0883 | regret 0.2193+-0.0533 | kendall 0.4093+-0.0348
+S1-satQKD | SIREN-matched | n 5 | r2 0.8654+-0.0175 | regret 0.1698+-0.0196 | kendall 0.4539+-0.0229
+S1-satQKD | TrigPoly | n 5 | r2 0.8000+-0.0332 | regret 0.1882+-0.0187 | kendall 0.4351+-0.0322
+S1-satQKD | TrigPoly-pairwise | n 5 | r2 0.7419+-0.0238 | regret 0.1894+-0.0188 | kendall 0.4366+-0.0289
+S1-satQKD | VQC | n 5 | r2 0.8613+-0.0228 | regret 0.1486+-0.0157 | kendall 0.4609+-0.0249
+S2-recalib | MLP-matched | n 5 | r2 0.8379+-0.0391 | regret 0.0840+-0.0187 | kendall 0.4924+-0.0549
+S2-recalib | SIREN-matched | n 5 | r2 0.9445+-0.0064 | regret 0.0411+-0.0091 | kendall 0.5897+-0.0239
+S2-recalib | TrigPoly | n 5 | r2 0.9161+-0.0195 | regret 0.0531+-0.0039 | kendall 0.5684+-0.0292
+S2-recalib | TrigPoly-pairwise | n 5 | r2 0.8548+-0.0119 | regret 0.0688+-0.0146 | kendall 0.5389+-0.0253
+S2-recalib | VQC | n 5 | r2 0.9359+-0.0114 | regret 0.0461+-0.0111 | kendall 0.5851+-0.0195
+S3-revival | MLP-matched | n 5 | r2 0.8905+-0.0140 | regret 0.1265+-0.0216 | kendall 0.4597+-0.0498
+S3-revival | SIREN-matched | n 5 | r2 0.9126+-0.0196 | regret 0.1340+-0.0123 | kendall 0.4014+-0.0272
+S3-revival | TrigPoly | n 5 | r2 0.8787+-0.0366 | regret 0.1232+-0.0222 | kendall 0.4417+-0.0674
+S3-revival | TrigPoly-pairwise | n 5 | r2 0.8751+-0.0170 | regret 0.1267+-0.0268 | kendall 0.4142+-0.0459
+S3-revival | VQC | n 5 | r2 0.9190+-0.0109 | regret 0.1227+-0.0217 | kendall 0.4144+-0.0237
+## A decisions seeds 0-4
+S0-routing | VQC | groups 1250 | top1 0.7440 | top2 0.9344 | regret 0.1094 | loss_when_miss mean 0.4275 median 0.3850 | yield_retained 0.9260 | random_retained 0.2120
+S0-routing | TrigPoly | groups 1250 | top1 0.7432 | top2 0.9232 | regret 0.1059 | loss_when_miss mean 0.4123 median 0.3576 | yield_retained 0.9357 | random_retained 0.2120
+S0-routing | SIREN-matched | groups 1250 | top1 0.7456 | top2 0.9184 | regret 0.1079 | loss_when_miss mean 0.4243 median 0.3787 | yield_retained 0.9327 | random_retained 0.2120
+S0-routing | MLP-matched | groups 1250 | top1 0.5256 | top2 0.6936 | regret 0.3378 | loss_when_miss mean 0.7121 median 0.9018 | yield_retained 0.7789 | random_retained 0.2120
+S0-routing | TrigPoly-pairwise | groups 1250 | top1 0.6168 | top2 0.7568 | regret 0.2607 | loss_when_miss mean 0.6803 median 0.8742 | yield_retained 0.8502 | random_retained 0.2120
+S0-routing | PAIR VQC vs TrigPoly | disagree 0.1936 | both_hit 0.6608 | both_miss 0.1736 | when_disagree: VQC_better 0.5041 TrigPoly_better 0.4959 | loss_on_disagree VQC 0.3126 TrigPoly 0.2943 | per-seed disagree 0.208 0.248 0.172 0.172 0.168
+S0-routing | PAIR VQC vs SIREN-matched | disagree 0.1912 | both_hit 0.6648 | both_miss 0.1752 | when_disagree: VQC_better 0.5063 SIREN-matched_better 0.4937 | loss_on_disagree VQC 0.2971 SIREN-matched 0.2892 | per-seed disagree 0.240 0.232 0.160 0.168 0.156
+S0-routing | PAIR SIREN-matched vs TrigPoly | disagree 0.0912 | both_hit 0.7072 | both_miss 0.2184 | when_disagree: SIREN-matched_better 0.4825 TrigPoly_better 0.5175 | loss_on_disagree SIREN-matched 0.3474 TrigPoly 0.3249 | per-seed disagree 0.112 0.084 0.068 0.096 0.096
+S1-satQKD | VQC | groups 1250 | top1 0.6696 | top2 0.8240 | regret 0.1486 | loss_when_miss mean 0.4498 median 0.2780 | yield_retained 0.9550 | random_retained 0.2620
+S1-satQKD | TrigPoly | groups 1250 | top1 0.6208 | top2 0.7840 | regret 0.1882 | loss_when_miss mean 0.4963 median 0.3909 | yield_retained 0.9275 | random_retained 0.2620
+S1-satQKD | SIREN-matched | groups 1250 | top1 0.6504 | top2 0.7856 | regret 0.1698 | loss_when_miss mean 0.4856 median 0.3557 | yield_retained 0.9436 | random_retained 0.2620
+S1-satQKD | MLP-matched | groups 1250 | top1 0.5792 | top2 0.7496 | regret 0.2193 | loss_when_miss mean 0.5211 median 0.5159 | yield_retained 0.8770 | random_retained 0.2620
+S1-satQKD | TrigPoly-pairwise | groups 1250 | top1 0.6160 | top2 0.7792 | regret 0.1894 | loss_when_miss mean 0.4931 median 0.4133 | yield_retained 0.9107 | random_retained 0.2620
+S1-satQKD | PAIR VQC vs TrigPoly | disagree 0.3168 | both_hit 0.5448 | both_miss 0.2544 | when_disagree: VQC_better 0.4318 TrigPoly_better 0.2449 | loss_on_disagree VQC 0.3074 TrigPoly 0.4324 | per-seed disagree 0.312 0.292 0.340 0.312 0.328
+S1-satQKD | PAIR VQC vs SIREN-matched | disagree 0.3056 | both_hit 0.5640 | both_miss 0.2440 | when_disagree: VQC_better 0.3770 SIREN-matched_better 0.2827 | loss_on_disagree VQC 0.3399 SIREN-matched 0.4092 | per-seed disagree 0.300 0.260 0.308 0.344 0.316
+S1-satQKD | PAIR SIREN-matched vs TrigPoly | disagree 0.2688 | both_hit 0.5640 | both_miss 0.2928 | when_disagree: SIREN-matched_better 0.3452 TrigPoly_better 0.2500 | loss_on_disagree SIREN-matched 0.3870 TrigPoly 0.4556 | per-seed disagree 0.280 0.188 0.280 0.336 0.260
+S2-recalib | VQC | groups 1250 | top1 0.7104 | top2 0.8264 | regret 0.0461 | loss_when_miss mean 0.1590 median 0.0000 | yield_retained 0.9796 | random_retained 0.3471
+S2-recalib | TrigPoly | groups 1250 | top1 0.7000 | top2 0.8264 | regret 0.0531 | loss_when_miss mean 0.1770 median 0.0118 | yield_retained 0.9723 | random_retained 0.3471
+S2-recalib | SIREN-matched | groups 1250 | top1 0.7208 | top2 0.8392 | regret 0.0411 | loss_when_miss mean 0.1471 median 0.0000 | yield_retained 0.9774 | random_retained 0.3471
+S2-recalib | MLP-matched | groups 1250 | top1 0.6296 | top2 0.7800 | regret 0.0840 | loss_when_miss mean 0.2268 median 0.0824 | yield_retained 0.9278 | random_retained 0.3471
+S2-recalib | TrigPoly-pairwise | groups 1250 | top1 0.6792 | top2 0.8136 | regret 0.0688 | loss_when_miss mean 0.2144 median 0.0458 | yield_retained 0.9652 | random_retained 0.3471
+S2-recalib | PAIR VQC vs TrigPoly | disagree 0.2672 | both_hit 0.6216 | both_miss 0.2112 | when_disagree: VQC_better 0.2874 TrigPoly_better 0.2485 | loss_on_disagree VQC 0.1219 TrigPoly 0.1483 | per-seed disagree 0.244 0.264 0.276 0.292 0.260
+S2-recalib | PAIR VQC vs SIREN-matched | disagree 0.2200 | both_hit 0.6504 | both_miss 0.2192 | when_disagree: VQC_better 0.2255 SIREN-matched_better 0.2945 | loss_on_disagree VQC 0.1427 SIREN-matched 0.1200 | per-seed disagree 0.220 0.216 0.212 0.228 0.224
+S2-recalib | PAIR SIREN-matched vs TrigPoly | disagree 0.2208 | both_hit 0.6448 | both_miss 0.2240 | when_disagree: SIREN-matched_better 0.3080 TrigPoly_better 0.1920 | loss_on_disagree SIREN-matched 0.1012 TrigPoly 0.1558 | per-seed disagree 0.236 0.232 0.204 0.240 0.192
+S3-revival | VQC | groups 1250 | top1 0.7720 | top2 0.8920 | regret 0.1227 | loss_when_miss mean 0.5381 median 0.5393 | yield_retained 0.9795 | random_retained 0.2010
+S3-revival | TrigPoly | groups 1250 | top1 0.7656 | top2 0.8968 | regret 0.1232 | loss_when_miss mean 0.5254 median 0.4464 | yield_retained 0.9743 | random_retained 0.2010
+S3-revival | SIREN-matched | groups 1250 | top1 0.7720 | top2 0.8792 | regret 0.1340 | loss_when_miss mean 0.5878 median 0.7901 | yield_retained 0.9816 | random_retained 0.2010
+S3-revival | MLP-matched | groups 1250 | top1 0.7576 | top2 0.8936 | regret 0.1265 | loss_when_miss mean 0.5220 median 0.3400 | yield_retained 0.9718 | random_retained 0.2010
+S3-revival | TrigPoly-pairwise | groups 1250 | top1 0.7600 | top2 0.8856 | regret 0.1267 | loss_when_miss mean 0.5281 median 0.3958 | yield_retained 0.9749 | random_retained 0.2010
+S3-revival | PAIR VQC vs TrigPoly | disagree 0.1544 | both_hit 0.7232 | both_miss 0.1856 | when_disagree: VQC_better 0.5544 TrigPoly_better 0.4456 | loss_on_disagree VQC 0.5184 TrigPoly 0.5214 | per-seed disagree 0.152 0.156 0.180 0.156 0.128
+S3-revival | PAIR VQC vs SIREN-matched | disagree 0.1480 | both_hit 0.7312 | both_miss 0.1872 | when_disagree: VQC_better 0.5081 SIREN-matched_better 0.4919 | loss_on_disagree VQC 0.5036 SIREN-matched 0.5802 | per-seed disagree 0.192 0.160 0.144 0.152 0.092
+S3-revival | PAIR SIREN-matched vs TrigPoly | disagree 0.1608 | both_hit 0.7200 | both_miss 0.1824 | when_disagree: SIREN-matched_better 0.5423 TrigPoly_better 0.4577 | loss_on_disagree SIREN-matched 0.5589 TrigPoly 0.4913 | per-seed disagree 0.188 0.164 0.132 0.176 0.144
+## B paired 50-group seeds 0-4
+SIREN-matched | r2 0.6759+-0.1319 min 0.4412 median 0.7323 | regret 0.1986+-0.0776 max 0.3326 median 0.1642
+TrigPoly | r2 0.6481+-0.0958 min 0.5392 median 0.6090 | regret 0.1991+-0.0773 max 0.2889 median 0.2288
+VQC | r2 0.6888+-0.0640 min 0.5947 median 0.7020 | regret 0.1903+-0.0437 max 0.2644 median 0.1774
+VQC minus SIREN-matched | r2 diff 0.0129+-0.0912 wins 2/5 | regret diff -0.0083+-0.0369 wins(lower) 3/5
+VQC minus TrigPoly | r2 diff 0.0407+-0.1090 wins 2/5 | regret diff -0.0088+-0.0677 wins(lower) 2/5
+model  SIREN-matched  TrigPoly     VQC
+seed                                  
+0             0.7323    0.7569  0.7269
+1             0.7529    0.7411  0.7020
+2             0.7374    0.5944  0.6603
+3             0.7157    0.5392  0.7603
+4             0.4412    0.6090  0.5947
+model  SIREN-matched  TrigPoly     VQC
+seed                                  
+0             0.1531    0.0895  0.1510
+1             0.1451    0.1561  0.1774
+2             0.1642    0.2288  0.1692
+3             0.1980    0.2889  0.1896
+4             0.3326    0.2320  0.2644
